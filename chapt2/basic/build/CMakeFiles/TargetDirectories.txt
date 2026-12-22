@@ -1,0 +1,6 @@
+/home/dzy/d2lros/chapt1/basic/build/CMakeFiles/uninstall.dir
+/home/dzy/d2lros/chapt1/basic/build/CMakeFiles/first_node_uninstall.dir
+/home/dzy/d2lros/chapt1/basic/build/CMakeFiles/first_node.dir
+/home/dzy/d2lros/chapt1/basic/build/CMakeFiles/test.dir
+/home/dzy/d2lros/chapt1/basic/build/CMakeFiles/edit_cache.dir
+/home/dzy/d2lros/chapt1/basic/build/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/dzy/d2lros/chapt1/basic/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

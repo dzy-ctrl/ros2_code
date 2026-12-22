@@ -1,0 +1,23 @@
+build:
+	g++ first_ros2_node.cpp \
+	-I /opt/ros/lyrical/include/rclcpp \
+	-I /opt/ros/lyrical/include/rcl_interfaces \
+	-I /opt/ros/lyrical/include/rosidl_runtime_cpp \
+	-I /opt/ros/lyrical/include/rosidl_buffer \
+	-I /opt/ros/lyrical/include/rosidl_runtime_c \
+	-I /opt/ros/lyrical/include/service_msgs \
+	-I /opt/ros/lyrical/include/builtin_interfaces \
+	-I /opt/ros/lyrical/include/rosidl_typesupport_interface \
+	-I /opt/ros/lyrical/include/rcutils \
+	-I /opt/ros/lyrical/include/rcl \
+	-I /opt/ros/lyrical/include/rmw \
+	-I /opt/ros/lyrical/include/rcpputils \
+	-I /opt/ros/lyrical/include/rcl_yaml_param_parser \
+	-I /opt/ros/lyrical/include/type_description_interfaces \
+	-I /opt/ros/lyrical/include/rosidl_dynamic_typesupport \
+	-I /opt/ros/lyrical/include/tracetools \
+	-I /opt/ros/lyrical/include/libstatistics_collector \
+	-I /opt/ros/lyrical/include/statistics_msgs \
+	-I /opt/ros/lyrical/include/rosidl_typesupport_introspection_cpp \
+	-L /opt/ros/lyrical/lib \
+	-lrclcpp -lrcutils -o first_node 
